@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_income"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.income.IncomeFragment"
+        android:label="Income"
+        tools:layout="@layout/fragment_income" />
+
+    <fragment
+        android:id="@+id/nav_expenses"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.expense.ExpensesFragment"
+        android:label="Expenses"
+        tools:layout="@layout/fragment_expenses" />
+
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/nav_categories"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.settings.CategoriesFragment"
+        android:label="Categories"
+        tools:layout="@layout/fragment_categories" />
+    <fragment
+        android:id="@+id/nav_budgets"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.budgets.BudgetsFragment"
+        android:label="Budgets" />
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/nav_reports"
+        android:name="birzeit.edu.a1220481_1220686_courseproject.ui.reports.ReportsFragment"
+        android:label="Reports"
+        tools:layout="@layout/fragment_reports" />
+
+
+</navigation>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="28dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp">
+
+            <!-- App Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mizan"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#3F51B5"
+                android:layout_gravity="center"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Page Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sign Up"
+                android:textSize="18sp"
+                android:textColor="#666666"
+                android:layout_gravity="center"
+                android:layout_marginBottom="24dp"/>
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:padding="14dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:backgroundTint="#3F51B5"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etFirst"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="First Name (3–10)"
+                android:padding="14dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:backgroundTint="#3F51B5"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etLast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Last Name (3–10)"
+                android:padding="14dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:backgroundTint="#3F51B5"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etPass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:padding="14dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:backgroundTint="#3F51B5"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etConfirm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Confirm Password"
+                android:inputType="textPassword"
+                android:padding="14dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:backgroundTint="#3F51B5"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Register"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:backgroundTint="#3F51B5"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Back to Login"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#333333"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
