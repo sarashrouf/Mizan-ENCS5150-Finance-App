@@ -82,8 +82,9 @@ The application stores data locally using SQLite database and provides a clean u
 
 
 ---
+## 📂 Project Structure
 
-## Project Structure
+```
 app/
 ├── src/main/
 │   ├── java/birzeit/edu/a1220481_1220686_courseproject/
@@ -104,7 +105,8 @@ app/
 │   └── AndroidManifest.xml
 │
 ├── build.gradle
-
+└── settings.gradle
+```
 ---
 
 
