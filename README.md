@@ -72,20 +72,14 @@ The application stores data locally using SQLite database and provides a clean u
 ### Login
 ![Login](screenshots/login.png)
 
-### Sign Up
-![Sign Up](screenshots/signup.png)
-
 ### Home Dashboard
 ![Home](screenshots/home_light.png)
 
-### Reports
-![Reports](screenshots/reports.png)
-
-### Profile
-![Profile](screenshots/profile.png)
+![Home](screenshots/home_dark.png)
 
 ### Budgets and Goals
 ![Budgets](screenshots/budgets.png)
+
 
 ---
 
