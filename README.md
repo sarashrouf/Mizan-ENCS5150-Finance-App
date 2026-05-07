@@ -127,4 +127,8 @@ git clone https://github.com/sarashrouf/Mizan-ENCS5150-Finance-App.git
 ## Course
 
 ENCS5150 – Advanced Computer Systems Engineering Laboratory  
-Birzeit University 
+Birzeit University
+
+## 👥 Team Members
+- Dareen Abu Al-Haj  
+- Sara Shrouf  
